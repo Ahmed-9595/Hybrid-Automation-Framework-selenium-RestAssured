@@ -59,12 +59,12 @@ public class FullEmployeeFlowTest extends TestBase {
         // Step 1: Login (UI)
         // -----------------------------
         logger.info("Navigating to login page");
-        getDriver().get(ConfigUtils.getInstance().getUrl("loginUrl"));
-
         LoginPage login = new LoginPage(getDriver());
-        login.login("Admin", "admin123");
-        login.captureSessionCookie();
-        logger.info("Logged in successfully - Session cookie captured");
+        login
+                .navigateToLoginPage()
+                .login("Admin", "admin123")
+                .captureSessionCookie();
+        logger.info("Logged in via UI - Session cookie captured");
 
         // -----------------------------
         // Step 2: Create Employee (API)

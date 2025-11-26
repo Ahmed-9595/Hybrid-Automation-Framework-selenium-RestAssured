@@ -1,1 +1,0 @@
-{"uuid":"a195ff2c-2ce0-4823-b494-399fd29d0cd3","name":"OrangeHRM API Test Suite","children":["ab4ff2cf-fb83-48d5-88e6-558c090abbd4"],"befores":[{"name":"screenshotCleanUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1764098440194,"stop":1764098440268}],"afters":[],"start":1764098440153,"stop":1764098504010}

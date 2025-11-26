@@ -18,10 +18,11 @@ public class PIMPageTest extends TestBase {
     @BeforeMethod
     public void createEmp(){
         logger.info("navigate to login page");
-        getDriver().get(ConfigUtils.getInstance().getUrl("loginUrl"));
         LoginPage login = new LoginPage(getDriver());
-        login.login("Admin", "admin123");
-        login.captureSessionCookie();
+        login
+                .navigateToLoginPage()
+                .login("Admin", "admin123")
+                .captureSessionCookie();
         logger.info("Logged in via UI - Session cookie captured");
 
         String employeeFilePath = FilePaths.EMPLOYEE_PATH;

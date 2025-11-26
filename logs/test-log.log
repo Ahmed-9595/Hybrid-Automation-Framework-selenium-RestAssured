@@ -1396,3 +1396,92 @@ Session ID: 614de641b663f02423300ccabd44387c
 2025-11-26 12:03:36 [INFO] Verify success message displayed: true
 2025-11-26 12:03:36 [INFO] Verify success message Text displayed: true
 2025-11-26 12:03:36 [INFO] Job details saved successfully
+2025-11-26 12:25:39 [INFO]  Screenshot folder does not exist: C:\Automation task\orangehrm-hybrid-automation\screenshots
+2025-11-26 12:25:45 [INFO] Loading test data from JSON files
+2025-11-26 12:25:47 [INFO] All test data loaded successfully
+2025-11-26 12:25:47 [INFO] Navigating to login page
+2025-11-26 12:25:54 [INFO] Start login process
+2025-11-26 12:26:04 [INFO] Logged in successfully - Session cookie captured
+2025-11-26 12:26:04 [INFO] Creating employee via API
+2025-11-26 12:26:04 [INFO] Start create employee via API
+2025-11-26 12:26:12 [INFO] Response Status: 200
+2025-11-26 12:26:15 [INFO] Employee created successfully:number 207
+2025-11-26 12:26:15 [INFO] Start Adding Personal Details
+2025-11-26 12:26:16 [INFO] Response Status: 200
+2025-11-26 12:26:16 [INFO] Personal details added successfully for employee: 207
+2025-11-26 12:26:16 [INFO] Searching employee in UI
+2025-11-26 12:26:20 [INFO] Employee details page opened successfully
+2025-11-26 12:26:20 [INFO] Filling contact details
+2025-11-26 12:26:20 [INFO] Opening Contact tab.
+2025-11-26 12:26:22 [INFO] Filling contact details. street1=4284 Kertzmann Burgs, street2=Suite 786, city=Cairo, state=Nasr City, zip=11311, mobile=01111111111, email=test1764152747256@mail.com
+2025-11-26 12:26:25 [INFO] Clicking save button on Contact Details.
+2025-11-26 12:26:27 [INFO] Verify success message displayed: true
+2025-11-26 12:26:27 [INFO] Verify success message Text displayed: true
+2025-11-26 12:26:27 [INFO] Uploading file from path: C:\Automation task\orangehrm-hybrid-automation/src/test/resources/files/sample.jpg
+2025-11-26 12:26:28 [INFO] Verify success message displayed: true
+2025-11-26 12:26:28 [INFO] Verify success message Text displayed: true
+2025-11-26 12:26:28 [INFO] Getting attachment count from grid.
+2025-11-26 12:26:31 [INFO] Attachment count: 1
+2025-11-26 12:26:31 [INFO] Contact details and file upload verified
+2025-11-26 12:26:31 [INFO] Filling job details
+2025-11-26 12:26:31 [INFO] Opening Job tab.
+2025-11-26 12:26:32 [INFO] Fill Job Details field started. joinedDate=15-06-2015, jobTitle=Software Engineer, employmentStatus=Part-Time Internship, subUnit=Quality Assurance, location=Canadian Regional HQ
+2025-11-26 12:26:33 [INFO] Entered joined date: which follow the format 'yyyy-dd-MM' 2015-15-06
+2025-11-26 12:26:34 [INFO] Clicked on Software Engineer using regular click
+2025-11-26 12:26:34 [INFO] Selected job title: Software Engineer
+2025-11-26 12:26:35 [INFO] Clicked on Quality Assurance using regular click
+2025-11-26 12:26:35 [INFO] Selected sub unit: Quality Assurance
+2025-11-26 12:26:35 [INFO] Clicked on Canadian Regional HQ using regular click
+2025-11-26 12:26:35 [INFO] Selected location: Canadian Regional HQ
+2025-11-26 12:26:35 [INFO] Checked include contract checkbox.
+2025-11-26 12:26:35 [INFO] Contract start date follow the format 'yyyy-dd-MM' and set to: 2025-26-11
+2025-11-26 12:26:36 [INFO] Contract end date follow the format 'yyyy-dd-MM' and set to: 2026-26-11
+2025-11-26 12:26:36 [INFO] Clicking Save button on Job Details.
+2025-11-26 12:26:37 [INFO] Verify success message displayed: true
+2025-11-26 12:26:37 [INFO] Verify success message Text displayed: true
+2025-11-26 12:26:37 [INFO] Job details saved successfully
+2025-11-26 13:45:40 [INFO]  Screenshot folder does not exist: C:\Automation task\orangehrm-hybrid-automation\screenshots
+2025-11-26 13:45:43 [INFO] Loading test data from JSON files
+2025-11-26 13:45:45 [INFO] All test data loaded successfully
+2025-11-26 13:45:45 [INFO] Navigating to login page
+2025-11-26 13:45:49 [INFO] Login form found on attempt 1
+2025-11-26 13:45:49 [INFO] Start login process
+2025-11-26 13:45:51 [INFO] Logged in via UI - Session cookie captured
+2025-11-26 13:45:51 [INFO] Creating employee via API
+2025-11-26 13:45:51 [INFO] Start create employee via API
+2025-11-26 13:46:00 [INFO] Response Status: 200
+2025-11-26 13:46:03 [INFO] Employee created successfully:number 336
+2025-11-26 13:46:03 [INFO] Start Adding Personal Details
+2025-11-26 13:46:06 [INFO] Response Status: 200
+2025-11-26 13:46:06 [INFO] Personal details added successfully for employee: 336
+2025-11-26 13:46:06 [INFO] Searching employee in UI
+2025-11-26 13:46:14 [INFO] Employee details page opened successfully
+2025-11-26 13:46:14 [INFO] Filling contact details
+2025-11-26 13:46:14 [INFO] Opening Contact tab.
+2025-11-26 13:46:16 [INFO] Filling contact details. street1=678 Bryan Ramp, street2=Suite 318, city=Cairo, state=Nasr City, zip=11311, mobile=01111111111, email=test1764157545415@mail.com
+2025-11-26 13:46:19 [INFO] Clicking save button on Contact Details.
+2025-11-26 13:46:21 [INFO] Verify success message displayed: true
+2025-11-26 13:46:21 [INFO] Verify success message Text displayed: true
+2025-11-26 13:46:21 [INFO] Uploading file from path: C:\Automation task\orangehrm-hybrid-automation/src/test/resources/files/sample.jpg
+2025-11-26 13:46:21 [INFO] Verify success message displayed: true
+2025-11-26 13:46:21 [INFO] Verify success message Text displayed: true
+2025-11-26 13:46:21 [INFO] Getting attachment count from grid.
+2025-11-26 13:46:25 [INFO] Attachment count: 1
+2025-11-26 13:46:25 [INFO] Contact details and file upload verified
+2025-11-26 13:46:25 [INFO] Filling job details
+2025-11-26 13:46:25 [INFO] Opening Job tab.
+2025-11-26 13:46:26 [INFO] Fill Job Details field started. joinedDate=15-06-2015, jobTitle=Software Engineer, employmentStatus=Part-Time Internship, subUnit=Quality Assurance, location=Canadian Regional HQ
+2025-11-26 13:46:27 [INFO] Entered joined date: which follow the format 'yyyy-dd-MM' 2015-15-06
+2025-11-26 13:46:29 [INFO] Clicked on Software Engineer using regular click
+2025-11-26 13:46:29 [INFO] Selected job title: Software Engineer
+2025-11-26 13:46:29 [INFO] Clicked on Quality Assurance using regular click
+2025-11-26 13:46:29 [INFO] Selected sub unit: Quality Assurance
+2025-11-26 13:46:29 [INFO] Clicked on Canadian Regional HQ using regular click
+2025-11-26 13:46:29 [INFO] Selected location: Canadian Regional HQ
+2025-11-26 13:46:29 [INFO] Checked include contract checkbox.
+2025-11-26 13:46:30 [INFO] Contract start date follow the format 'yyyy-dd-MM' and set to: 2025-26-11
+2025-11-26 13:46:30 [INFO] Contract end date follow the format 'yyyy-dd-MM' and set to: 2026-26-11
+2025-11-26 13:46:30 [INFO] Clicking Save button on Job Details.
+2025-11-26 13:46:31 [INFO] Verify success message displayed: true
+2025-11-26 13:46:31 [INFO] Verify success message Text displayed: true
+2025-11-26 13:46:31 [INFO] Job details saved successfully
