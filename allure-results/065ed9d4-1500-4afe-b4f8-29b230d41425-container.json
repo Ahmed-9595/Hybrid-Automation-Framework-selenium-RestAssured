@@ -1,0 +1,1 @@
+{"uuid":"065ed9d4-1500-4afe-b4f8-29b230d41425","name":"Surefire suite","children":["d62d1c79-bfe8-4ec8-b519-dfc58fd03321"],"befores":[{"name":"screenshotCleanUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1764096243725,"stop":1764096243795}],"afters":[],"start":1764096243681,"stop":1764096372671}

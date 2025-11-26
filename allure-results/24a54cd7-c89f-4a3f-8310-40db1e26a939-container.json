@@ -1,0 +1,1 @@
+{"uuid":"24a54cd7-c89f-4a3f-8310-40db1e26a939","name":"Default Suite","children":["c71280bd-ee72-4be4-8a0a-2a79bd06fea5"],"befores":[{"name":"screenshotCleanUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1764107264128,"stop":1764107264176}],"afters":[],"start":1764107263978,"stop":1764107335098}

@@ -1,0 +1,13 @@
+{
+  "lastName": "QC",
+  "firstName": "Mostafa",
+  "middleName": "Weal",
+  "employeeId": "{{employeeId}}",
+  "otherId": "5",
+  "drivingLicenseNo": "5845",
+  "drivingLicenseExpiredDate": "2025-08-31",
+  "gender": "1",
+  "maritalStatus": "Single",
+  "birthday": "1998-11-30",
+  "nationalityId": 55
+}

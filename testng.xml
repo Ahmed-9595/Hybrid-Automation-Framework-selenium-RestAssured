@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="OrangeHRM Test Suite" >
+    <test name="Employee Management E2E Test">
+        <classes>
+            <class name="testCases.ui.FullEmployeeFlowTest"/>
+        </classes>
+    </test>
+</suite>

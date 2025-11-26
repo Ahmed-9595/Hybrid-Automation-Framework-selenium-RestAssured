@@ -1,0 +1,1 @@
+{"uuid":"caca76b1-b8df-4458-bd4d-b11558b30972","name":"OrangeHRM Test Suite","children":["02b77785-7ec3-412d-991a-404f9d63fae1"],"befores":[{"name":"screenshotCleanUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1764148335187,"stop":1764148335234}],"afters":[],"start":1764148334932,"stop":1764148405076}
